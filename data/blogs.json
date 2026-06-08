@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "title": "Mastering Next.js App Router",
+    "content": "The App Router brings powerful features like Server Components and nested layouts."
+  },
+  {
+    "id": "2",
+    "title": "Deep Dive into Route Handlers",
+    "content": "Route Handlers allow you to create custom request handlers using Web Request APIs."
+  },
+  {
+    "id": "3",
+    "title": "My First Live Test",
+    "content": "This data will save permanently directly to our local JSON file storage system!"
+  }
+]
